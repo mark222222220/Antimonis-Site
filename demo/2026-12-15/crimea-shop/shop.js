@@ -61,7 +61,12 @@ function catalog(){
  $('.sort select').onchange=e=>{sort=e.target.value;draw()};all('[data-cat]').forEach(b=>b.onclick=()=>{cat=+b.dataset.cat;draw()});
  $('[data-do="filters"]').onclick=()=>{drawer('Размер',`<p>Показать вещи в вашем размере</p><div class="sizes">${sizes.map(s=>`<button aria-pressed="${s===size}" data-pick="${s}">${s}</button>`).join('')}</div><button class="under" data-pick="">Все размеры</button>`);all('[data-pick]').forEach(t=>t.onclick=()=>{size=t.dataset.pick;draw();sheet.close()})};draw()
 }
-function matches(g,v){return v.toLowerCase().trim().split(/\s+/).every(w=>(g.name+' '+groups[g.cat]+' '+g.cut+' '+g.desc).toLowerCase().includes(w))}
+const searchTags=['пальто оверсайз','жакеты блейзер пиджак пиджаки','джинсовки джинсовая куртки деним','чёрное чёрные платья длинное макси','водолазки гольф чёрная','куртки чёрная кожаная кожа','джинсы деним','свитеры светлый белый джемпер','пиджак пиджаки жакеты чёрный блейзер','чёрное чёрные вечернее вечерние платья','пальто длинное','джинсы деним'];
+const normalize=str=>str.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9 ]/gi,' ').trim();
+function matches(g,v){
+ const description=normalize([g.name,groups[g.cat],g.cut,searchTags[g.i],g.cat===1||g.cat===3?'зима зимняя зимнее':'',...g.sz].join(' ')).split(/\s+/);
+ return normalize(v).split(/\s+/).every(w=>description.some(token=>token.startsWith(w)))
+}
 function lookbook(){
  host.innerHTML=`<div class="wrap"><div class="pageTitle bar"><h1>Off <em>Duty</em></h1><span class="micro">Лукбук / Зима 26—27</span></div></div>${edits.map((l,i)=>`<section class="split story" id="look${i}"><div class="media">${pic([3,12,16][i],l.title,i===0)}</div><div class="storyInfo"><span class="micro">Образ 0${i+1} / 03</span><h2>${l.title}</h2><p>${l.txt}</p><div class="together">${l.list.map(j=>mini(collection[j])).join('')}</div></div></section>`).join('')}`
 }
