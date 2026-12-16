@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fffaee"><title>Познайка · Евпатория · Демо</title>
+<style>:root{--w:#fffaee;--ink:#142f37;--a:#075f69;--p:#cde8e7;--b:#fa734b;--c:#f5c748;}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;color:var(--ink);background:var(--w);font:16px/1.53 Arial,Helvetica,sans-serif;--face:Arial,Helvetica,sans-serif;--weight:760;--radius:32px;--btn:35px;--l:var(--ink)}
+.arch,.leaf{--face:Georgia,'Times New Roman',serif;--weight:500}.leaf{--radius:4px;--btn:5px}.paper{--radius:15px;--btn:9px}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--a);outline-offset:4px}
+.demo{background:var(--ink);color:var(--w);font-size:13px;font-weight:600;letter-spacing:.025em;text-align:center;padding:7px}
+.wrap{width:min(90%,1170px);margin:auto}nav,.brand,.location,.btn,.bar,.logo,.address,footer,.tab,.details,.step{display:flex;align-items:center}
+nav,footer,.address,.tab,.bar{justify-content:space-between;gap:14px}nav{padding:24px 0}
+.brand{font:700 clamp(20px,3vw,30px)/1 var(--face);letter-spacing:-.04em;gap:10px}.logo{color:var(--w);background:var(--a);width:38px;height:38px;border-radius:50%;justify-content:center;flex:none}
+.logo svg{width:24px;height:24px}.location{gap:7px;font-size:15px;font-weight:600}.location:hover{text-decoration:underline}
+section,aside{margin-bottom:clamp(45px,6vw,82px)}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;gap:2%;align-items:center;min-height:450px}
+.copy{position:relative;padding:28px 0}.eyebrow,.step{color:var(--a);font-size:12px;letter-spacing:.115em;text-transform:uppercase;font-weight:bold}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--face);font-weight:var(--weight);letter-spacing:-.045em;line-height:1.01}
+h1{font-size:clamp(49px,6.1vw,82px);text-wrap:balance;margin:19px 0;animation:arrive .65s ease both}
+.copy p{font-size:clamp(16px,1.55vw,20px);max-width:39ch;line-height:1.48}
+.btn{display:inline-flex;justify-content:center;gap:20px;min-height:48px;font-weight:bold;border-radius:var(--btn);padding:13px 22px;background:var(--a);color:var(--w);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(.91)}.btn svg{width:20px}.copy .btn{margin-top:27px}
+.art{background:var(--p);border-radius:var(--radius);overflow:hidden}.art svg{width:100%;display:block}
+.bold .hero{border-radius:var(--radius);background:var(--p);padding:3% 2% 3% 5%}
+.bold .art{background:radial-gradient(ellipse at center,var(--w) 0%,var(--w) 54%,transparent 54.3%);border-radius:50%;transform:rotate(-4deg)}
+.arch .art{border-radius:50% 50% 16px 16px/63% 63% 16px 16px;padding-top:6%}
+.arch h1{font-style:italic}.arch .hero,.leaf .hero{gap:5%}.leaf .art{order:-1;border-radius:46% 46% 0 0/0 60% 0 0}
+.leaf h1{font-size:clamp(50px,6.3vw,86px)}
+.paper .hero{grid-template-columns:.94fr 1.06fr;gap:5%}.paper .art{background-image:radial-gradient(#0002 1px,transparent 1.2px);background-size:15px 15px;border:2px solid var(--ink);box-shadow:6px 6px var(--ink);transform:rotate(1.7deg);order:-1}
+.paper .btn{box-shadow:3px 3px var(--ink)}.paper h1{letter-spacing:-.065em}
+@keyframes arrive{from{transform:translateY(12px);opacity:0}}
+@keyframes sway{50%{transform:translateY(-5px)}}@keyframes shine{50%{opacity:.55}}
+.float{animation:sway 6s ease-in-out infinite}.stars{animation:shine 3.6s ease-in-out infinite}
+h2{font-size:clamp(34px,4.2vw,56px);text-wrap:balance}.step{gap:10px;margin-bottom:12px}
+.step:before{content:'';width:30px;height:2px;background:var(--b)}
+.grid{display:grid;grid-template-columns:1fr 1.47fr;gap:4%;margin-top:28px;align-items:stretch}
+.tabs{display:grid;align-content:start;gap:8px}.tab{border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);width:100%;text-align:left;padding:17px 18px;font:var(--weight) clamp(20px,2.1vw,27px)/1.17 var(--face);letter-spacing:-.02em;transition:background .22s}
+.tab svg{flex:none}.tab:hover,.tab[aria-pressed=true]{background:var(--p);border-color:transparent;border-radius:var(--btn);color:var(--a)}.tab[aria-pressed=true] svg{transform:rotate(45deg)}
+.detail{padding:clamp(23px,3.8vw,48px);background:color-mix(in srgb,var(--p) 56%,var(--w));border-radius:var(--radius)}
+h3{font-size:clamp(28px,3vw,40px);margin-bottom:14px}.detail p{max-width:54ch;font-size:17px}.note{font-weight:bold;font-size:13px;text-transform:uppercase;letter-spacing:.07em;margin:19px 0 4px;color:var(--a)}
+.detail .btn{margin-top:23px;font-size:15px}.detail .btn.chosen{background:var(--ink)}
+.list{border:1px solid var(--a);border-radius:var(--radius);margin-top:24px;padding:24px 4%;background:var(--w)}.list strong{font-size:20px}.list button,.bar a{text-decoration:underline;text-underline-offset:4px;padding-block:9px}
+.list ul{padding:0 0 0 21px;line-height:1.55}.list li{margin-block:7px}.list small,.fine{font-size:14px;opacity:.81}.fine{margin-top:14px}.list textarea{display:block;width:100%;margin-top:16px;background:var(--w);color:var(--ink);border:1px solid;border-radius:8px;font:inherit;padding:12px}
+[hidden]{display:none!important}.address{padding:clamp(23px,4vw,47px);border-radius:var(--radius);background:var(--ink);color:var(--w);gap:28px;flex-wrap:wrap;margin-bottom:26px}.address h2{font-size:clamp(28px,3vw,39px);max-width:22ch;margin-bottom:11px}.address .btn{color:var(--ink);background:var(--w);font-size:15px}.address .step{color:var(--w)}.hours{font-size:16px;line-height:1.7}.hours b{display:block;margin-bottom:5px}
+footer{padding-bottom:30px;font-size:13px;flex-wrap:wrap}footer b{white-space:nowrap}footer p{max-width:75ch}
+@media(max-width:850px){.hero{min-height:0}h1,.leaf h1{font-size:clamp(42px,6.6vw,57px)}.copy p{font-size:16px}.bold .hero{padding:4%}.grid{grid-template-columns:1fr 1.33fr;gap:3%}}
+@media(max-width:710px){.wrap{width:min(91%,505px)}.hero,.paper .hero{display:flex;flex-direction:column;align-items:stretch;gap:0}nav{padding:18px 0}.brand{font-size:clamp(17px,5vw,24px);gap:7px}.logo{width:30px;height:30px}.logo svg{width:21px;height:21px}
+.location{font-size:13px;gap:4px}.location svg{width:16px}.demo{font-size:12px}.copy{padding:17px 0 0}.eyebrow,.step{font-size:11px}h1,.leaf h1{font-size:clamp(39px,11vw,57px);margin:14px 0}.copy .btn{margin-top:20px}
+.art{margin-top:21px}.art svg{height:clamp(176px,55vw,250px)}.arch .art{padding-top:4%}.bold .hero{padding:24px 6% 14px;border-radius:24px}.bold .copy{padding:0}.bold .art{margin-top:12px}
+.leaf .art,.paper .art{margin-top:5px;margin-bottom:10px}.paper .art{transform:rotate(.8deg);box-shadow:4px 4px var(--ink)}
+.grid{display:block;margin-top:20px}.tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}.tab{width:auto;padding:12px 14px;font:bold 15px/1.2 Arial,sans-serif;min-height:44px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:var(--btn);letter-spacing:0}.tab svg{display:none}
+.detail{border-radius:16px;padding:23px 20px}.detail p{font-size:16px}.list{padding:17px;border-radius:16px}.list strong{font-size:18px}.bar{flex-wrap:wrap;gap:6px}.bar button{font-size:15px}
+.address{flex-direction:column;align-items:flex-start;gap:18px;border-radius:16px}.address h2{line-height:1.08}.address .btn{width:100%}footer{gap:10px}}
+@media(max-width:359px){.brand{font-size:16px}.location{font-size:12px}.logo{width:26px;height:26px}.location svg{display:none}.btn{font-size:15px;padding:12px 16px}.tab{font-size:14px;padding-inline:10px}.copy p{font-size:15px}.demo{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body class="bold">
+<div class="demo">Демо • неофициальный концепт</div>
+<div class="wrap">
+<nav aria-label="Магазин"><div class="brand"><span class="logo"><svg viewBox="0 0 26 26" aria-hidden="true"><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(0.0 13 13)" fill="currentColor"/><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(60.0 13 13)" fill="currentColor"/><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(120.0 13 13)" fill="currentColor"/><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(180.0 13 13)" fill="currentColor"/><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(240.0 13 13)" fill="currentColor"/><ellipse rx="2.1" ry="5.6" cy="6.8" cx="13" transform="rotate(300.0 13 13)" fill="currentColor"/></svg></span><span id="store">Познайка</span></div><a href="#place" class="location"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M20 10C20 15 12 22 12 22S4 15 4 10A8 8 0 1 1 20 10M15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10"/></svg>Евпатория</a></nav>
+<main>
+<section class="hero"><div class="copy">
+<div class="eyebrow">Книги и канцтовары</div><h1>Что почитаем?</h1>
+<p>Книги, принадлежности для школы и игрушки на проспекте Победы. Составьте свой список к визиту.</p><a class="btn" href="#catalog">Выбрать категорию <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(135 12 12)" d="M5 19L19 5M6 5H19V18"/></svg></a></div>
+<div class="art"><svg viewBox="0 0 440 344" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="221" cy="301" rx="151" ry="12" fill="var(--ink)" opacity=".10"/><g class="float"><g transform="translate(92 246) rotate(0)"><rect x="0" y="0" width="244" height="55" rx="10" fill="var(--a)"/><rect x="20" y="6" width="227" height="43" rx="5" fill="var(--w)"/><rect x="24" y="16" width="216" height="2" rx="0" fill="var(--p)"/><rect x="26" y="35" width="213" height="2" rx="0" fill="var(--p)"/><rect x="8" y="10" width="4" height="35" rx="4" fill="var(--p)"/></g><g transform="translate(130 191) rotate(0)"><rect x="0" y="0" width="218" height="55" rx="10" fill="var(--b)"/><rect x="20" y="6" width="201" height="43" rx="5" fill="var(--w)"/><rect x="24" y="16" width="190" height="2" rx="0" fill="var(--p)"/><rect x="26" y="35" width="187" height="2" rx="0" fill="var(--p)"/><rect x="8" y="10" width="4" height="35" rx="4" fill="var(--p)"/></g><g transform="translate(102 138) rotate(-3)"><rect x="0" y="0" width="216" height="55" rx="10" fill="var(--c)"/><rect x="20" y="6" width="199" height="43" rx="5" fill="var(--w)"/><rect x="24" y="16" width="188" height="2" rx="0" fill="var(--p)"/><rect x="26" y="35" width="185" height="2" rx="0" fill="var(--p)"/><rect x="8" y="10" width="4" height="35" rx="4" fill="var(--p)"/></g><g transform="translate(212 95) rotate(-5)"><path d="M-82 -13L-50 -40H-30 M82 -13L50 -40H30 M-20 1Q0 -15 20 1" fill="none" stroke="var(--ink)" stroke-width="6"/><circle cx="-49" cy="0" r="31" stroke="var(--ink)" stroke-width="8" fill="var(--w)" fill-opacity=".52"/><circle cx="49" cy="0" r="31" stroke="var(--ink)" stroke-width="8" fill="var(--w)" fill-opacity=".52"/></g><path d="M163 199V254L178 244L193 254V199Z" fill="var(--a)" stroke="none" stroke-width="3"/></g><g class="stars"><g transform="translate(62 92) scale(0.8)"><path d="M0 -21 Q1 -1 19 0 Q1 1 0 21 Q-1 1 -19 0 Q-1 -1 0 -21" fill="var(--ink)" stroke="none" stroke-width="3"/></g><g transform="translate(359 66) scale(1.15)"><path d="M0 -21 Q1 -1 19 0 Q1 1 0 21 Q-1 1 -19 0 Q-1 -1 0 -21" fill="var(--a)" stroke="none" stroke-width="3"/></g><g transform="translate(377 203) scale(0.6)"><path d="M0 -21 Q1 -1 19 0 Q1 1 0 21 Q-1 1 -19 0 Q-1 -1 0 -21" fill="var(--b)" stroke="none" stroke-width="3"/></g><circle cx="351" cy="251" r="5" fill="var(--ink)"/><circle cx="74" cy="54" r="5" fill="var(--b)"/></g></svg></div></section>
+<section id="catalog"><div class="step">По категориям</div>
+<h2>Список к визиту</h2>
+<div class="grid"><div class="tabs" role="group" aria-label="Категории"><button type="button" class="tab" aria-controls="panel" aria-pressed="true">Книги<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M5 19L19 5M6 5H19V18"/></svg></button><button type="button" class="tab" aria-controls="panel" aria-pressed="false">Тетради<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M5 19L19 5M6 5H19V18"/></svg></button><button type="button" class="tab" aria-controls="panel" aria-pressed="false">Игрушки<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M5 19L19 5M6 5H19V18"/></svg></button></div>
+<div class="detail">
+<div id="panel" aria-live="polite" aria-atomic="true"><h3 id="title">Книги</h3><p id="tip">Запишите название и фамилию автора. Если ищете продолжение, проверьте номер тома в серии.</p>
+<div class="note">Что уточнить</div><p id="things">Автор, название книги, серия</p></div>
+<button class="btn" id="add" type="button" aria-pressed="false">Добавить в список</button></div></div>
+<div id="list" class="list" hidden><div class="bar"><strong>Ваш список</strong><button id="clear" type="button">Очистить</button></div>
+<ul id="items" aria-live="polite"></ul>
+<small>Список останется на странице до её обновления.</small>
+<div class="bar"><button id="copy" type="button" aria-live="polite">Скопировать список</button><a href="#place">Как добраться ↓</a></div>
+<textarea id="manual" hidden readonly rows="6" aria-label="Текст для копирования"></textarea></div>
+<p class="fine">Пример каталога. Наличие и цены уточняйте в магазине.</p></section>
+<aside id="place" class="address"><div><div class="step">Адрес магазина</div><h2>Евпатория</h2><p id="addr">проспект Победы, 67</p></div>
+<div class="hours"><b>Режим работы</b>Пн–Пт 9:00–18:00<br>Сб–Вс 9:00–15:00</div>
+<a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/org/poznayka/144526167351/">Яндекс Карты <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M5 19L19 5M6 5H19V18"/></svg></a></aside>
+</main><footer><p>Демо • неофициальный концепт. Страница не принимает заказы. Адрес и часы работы указаны по данным Яндекс Карт на 16 декабря 2026 года.</p><b>Antimonis Site</b></footer></div>
+<script>const options=[["Книги", "Запишите название и фамилию автора. Если ищете продолжение, проверьте номер тома в серии.", "Автор, название книги, серия"], ["Тетради", "Проверьте требования к обложке и разлиновке. Для разных предметов может отличаться число листов.", "Формат, число листов, клетка или линейка"], ["Игрушки", "Для подарка вспомните любимые занятия ребёнка и уточните возрастную маркировку на коробке.", "Интересы, возраст, размер игрушки"]];
+const get=id=>document.getElementById(id);
+const tabs=[...document.querySelectorAll('.tab')], chosen=new Set();
+let current=0;
+function refresh(){
+  get('add').textContent=chosen.has(current)?'Убрать из списка':'Добавить в список';
+  get('add').classList.toggle('chosen',chosen.has(current));
+  get('add').setAttribute('aria-pressed',String(chosen.has(current)));
+  get('list').hidden=chosen.size===0;
+  get('items').replaceChildren(...Array.from(chosen,i=>{
+    const li=document.createElement('li');
+    li.textContent=options[i][0]+' — '+options[i][2].toLowerCase();
+    return li;
+  }));
+  get('copy').textContent='Скопировать список';
+  get('manual').hidden=true;
+}
+function show(i){
+  current=i;
+  tabs.forEach((tab,k)=>tab.setAttribute('aria-pressed',String(k===i)));
+  [get('title').textContent,get('tip').textContent,get('things').textContent]=options[i];
+  refresh();
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&get('panel').animate)get('panel').animate([{opacity:.55,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0px)'}],{duration:220});
+}
+tabs.forEach((tab,k)=>tab.onclick=()=>show(k));
+get('add').onclick=()=>{if(chosen.has(current))chosen.delete(current);else chosen.add(current);refresh()};
+get('clear').onclick=()=>{chosen.clear();refresh();get('add').focus()};
+get('copy').onclick=async()=>{
+  const text=get('store').textContent+' · '+get('addr').textContent+'\n'+[...get('items').children].map(el=>'• '+el.textContent).join('\n');
+  try{await navigator.clipboard.writeText(text);get('copy').textContent='Список скопирован'}
+  catch{const m=get('manual');m.hidden=false;m.value=text;m.focus();m.select();get('copy').textContent='Скопируйте выделенный текст'}
+};
+</script></body></html>
